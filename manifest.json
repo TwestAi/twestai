@@ -2,7 +2,7 @@
 {
 "background_color": "#dc2a2a",
 "dir": "ltr",
-"görüntüle": "bağımsız",
+"display": "bağımsız",
 "name": "TwestAi",
 "yönlendirme": "herhangi",
 "scope": "/",
