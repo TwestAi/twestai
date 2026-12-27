@@ -1,0 +1,27 @@
+{
+  "name": "TwestAi",
+  "short_name": "TwestAi",
+  "description": "Kişisel yapay zeka asistanı",
+  "dir": "ltr",
+  "lang": "tr",
+  "start_url": "/twestai/",
+  "scope": "/twestai/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#890909",
+  "theme_color": "#2f2d2d",
+  "icons": [
+    {
+      "src": "/twestai/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/twestai/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
